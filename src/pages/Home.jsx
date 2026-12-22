@@ -68,7 +68,7 @@ const Home = () => {
         <Landing />
         <LandingIntro />
         <HotCollections settings={settings} />
-        <NewItems />
+        <NewItems settings={settings}/>
         <TopSellers />
         <BrowseByCategory />
       </div>
